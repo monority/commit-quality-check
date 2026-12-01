@@ -2,8 +2,6 @@
 
 A Git hook tool that checks staged changes before a commit and validates the commit message. It runs the project's own lint, format, typecheck, test, and build scripts, scans for secrets and debug artifacts, audits dependencies, scores the staged diff, and can suggest a conventional commit header.
 
-Requires Node.js 20 or later. Works with npm, pnpm, yarn, and bun.
-
 ## What it does
 
 - Pre-commit and commit-msg hooks managed by `cq enable`; Husky is optional.
@@ -11,6 +9,10 @@ Requires Node.js 20 or later. Works with npm, pnpm, yarn, and bun.
 - Risk analysis reads the staged diff, so removing tests inside a hunk raises the score.
 - Commit messages follow Conventional Commits or Gitmoji shortcodes.
 - Reports in CLI, JSON, SARIF, and Markdown; JSON payloads for CI.
+
+## Requirements
+
+Node.js 20 or later. Works with npm, pnpm, yarn, and bun.
 
 ## Install
 
